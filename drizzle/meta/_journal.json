@@ -1,0 +1,27 @@
+{
+  "version": "7",
+  "dialect": "mysql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "5",
+      "when": 1776066804762,
+      "tag": "0000_misty_corsair",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "5",
+      "when": 1776067032291,
+      "tag": "0001_luxuriant_living_tribunal",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "5",
+      "when": 1776100000000,
+      "tag": "0002_add_device_api_key",
+      "breakpoints": true
+    }
+  ]
+}
